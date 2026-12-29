@@ -1,0 +1,22 @@
+x = 5
+y = 3
+#print(x + y)
+#print(x * y)
+#print(x / y)
+#print(x // y)
+#print(x ** y)
+#print(x % y)
+
+number_1 = int(input("Enter the number 1:"))
+number_2 = int(input("Enter the number 2:"))
+print("-----------------")
+print("Jam",number_1 + number_2)
+print("-----------------")
+print("Menha",number_1 - number_2)
+print("-----------------")
+print("Zarb",number_1 * number_2)
+print("-----------------")
+print("Taghsim",number_1 / number_2)
+print("-----------------")
+print("Baghimande",number_1 % number_2)
+print("-----------------")
